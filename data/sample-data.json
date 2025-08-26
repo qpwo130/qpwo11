@@ -1,0 +1,159 @@
+{
+  "users": [
+    {
+      "id": 1629784800000,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2021-08-24T10:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1629784801000,
+      "name": "لابتوب ديل",
+      "price": 3500,
+      "quantity": 15,
+      "barcode": "1234567890123",
+      "createdAt": "2021-08-24T10:00:01.000Z"
+    },
+    {
+      "id": 1629784802000,
+      "name": "هاتف آيفون",
+      "price": 2500,
+      "quantity": 25,
+      "barcode": "1234567890124",
+      "createdAt": "2021-08-24T10:00:02.000Z"
+    },
+    {
+      "id": 1629784803000,
+      "name": "سماعة بلوتوث",
+      "price": 150,
+      "quantity": 50,
+      "barcode": "1234567890125",
+      "createdAt": "2021-08-24T10:00:03.000Z"
+    },
+    {
+      "id": 1629784804000,
+      "name": "شاحن لابتوب",
+      "price": 80,
+      "quantity": 100,
+      "barcode": "1234567890126",
+      "createdAt": "2021-08-24T10:00:04.000Z"
+    },
+    {
+      "id": 1629784805000,
+      "name": "ماوس لاسلكي",
+      "price": 45,
+      "quantity": 75,
+      "barcode": "1234567890127",
+      "createdAt": "2021-08-24T10:00:05.000Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1629784806000,
+      "name": "محمد أحمد",
+      "phone": "0501234567",
+      "address": "الرياض، المملكة العربية السعودية",
+      "points": 120,
+      "totalPurchases": 5500,
+      "createdAt": "2021-08-24T10:00:06.000Z"
+    },
+    {
+      "id": 1629784807000,
+      "name": "فاطمة علي",
+      "phone": "0557654321",
+      "address": "جدة، المملكة العربية السعودية",
+      "points": 85,
+      "totalPurchases": 3200,
+      "createdAt": "2021-08-24T10:00:07.000Z"
+    },
+    {
+      "id": 1629784808000,
+      "name": "عبدالله سلمان",
+      "phone": "0569876543",
+      "address": "الدمام، المملكة العربية السعودية",
+      "points": 210,
+      "totalPurchases": 8700,
+      "createdAt": "2021-08-24T10:00:08.000Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1629784809000,
+      "invoiceNumber": "INV-20210824-0001",
+      "customerName": "محمد أحمد",
+      "customerPhone": "0501234567",
+      "customerId": 1629784806000,
+      "date": "2021-08-24",
+      "paymentMethod": "cash",
+      "total": 3650,
+      "subtotal": 3173.91,
+      "tax": 476.09,
+      "createdAt": "2021-08-24T10:00:09.000Z"
+    },
+    {
+      "id": 1629784810000,
+      "invoiceNumber": "INV-20210824-0002",
+      "customerName": "فاطمة علي",
+      "customerPhone": "0557654321",
+      "customerId": 1629784807000,
+      "date": "2021-08-24",
+      "paymentMethod": "card",
+      "total": 2650,
+      "subtotal": 2304.35,
+      "tax": 345.65,
+      "createdAt": "2021-08-24T10:00:10.000Z"
+    }
+  ],
+  "invoiceItems": [
+    {
+      "id": 1629784811000,
+      "invoiceId": 1629784809000,
+      "productName": "لابتوب ديل",
+      "price": 3500,
+      "quantity": 1,
+      "total": 3500
+    },
+    {
+      "id": 1629784812000,
+      "invoiceId": 1629784809000,
+      "productName": "ماوس لاسلكي",
+      "price": 45,
+      "quantity": 1,
+      "total": 45
+    },
+    {
+      "id": 1629784813000,
+      "invoiceId": 1629784809000,
+      "productName": "شاحن لابتوب",
+      "price": 80,
+      "quantity": 2,
+      "total": 160
+    },
+    {
+      "id": 1629784814000,
+      "invoiceId": 1629784810000,
+      "productName": "هاتف آيفون",
+      "price": 2500,
+      "quantity": 1,
+      "total": 2500
+    },
+    {
+      "id": 1629784815000,
+      "invoiceId": 1629784810000,
+      "productName": "سماعة بلوتوث",
+      "price": 150,
+      "quantity": 1,
+      "total": 150
+    }
+  ],
+  "appSettings": {
+    "companyName": "شركة التقنية الحديثة",
+    "logo": null,
+    "background": null,
+    "whatsapp": "https://wa.me/966501234567",
+    "instagram": "https://instagram.com/techcompany"
+  }
+}

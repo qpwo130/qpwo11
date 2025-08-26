@@ -1,0 +1,39 @@
+{
+  "name": "desktop-app",
+  "version": "1.0.0",
+  "description": "تطبيق سطح المكتب مبني على الويب",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "keywords": [
+    "electron",
+    "desktop",
+    "app"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^latest",
+    "electron-builder": "^latest",
+    "electron-squirrel-startup": "^latest"
+  },
+  "build": {
+    "appId": "com.example.desktopapp",
+    "productName": "تطبيق سطح المكتب",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

@@ -1,0 +1,321 @@
+/* تصميم Neumorphic */
+:root {
+    --neumorphic-bg: #e0e5ec;
+    --neumorphic-light: #ffffff;
+    --neumorphic-dark: #b8bec9;
+    --primary-color: #4e73df;
+    --success-color: #1cc88a;
+    --danger-color: #e74a3b;
+    --warning-color: #f6c23e;
+    --info-color: #36b9cc;
+}
+
+body {
+    background-color: var(--neumorphic-bg);
+    font-family: 'Tajawal', sans-serif;
+    direction: rtl;
+    text-align: right;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.neumorphic-card {
+    background: var(--neumorphic-bg);
+    border-radius: 20px;
+    box-shadow: 8px 8px 16px var(--neumorphic-dark), 
+                -8px -8px 16px var(--neumorphic-light);
+    border: none;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.neumorphic-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 12px 12px 24px var(--neumorphic-dark), 
+                -12px -12px 24px var(--neumorphic-light);
+}
+
+.neumorphic-input {
+    background: var(--neumorphic-bg);
+    border: none;
+    border-radius: 12px;
+    box-shadow: inset 4px 4px 8px var(--neumorphic-dark), 
+                inset -4px -4px 8px var(--neumorphic-light);
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+    font-family: 'Tajawal', sans-serif;
+}
+
+.neumorphic-input:focus {
+    outline: none;
+    box-shadow: inset 6px 6px 12px var(--neumorphic-dark), 
+                inset -6px -6px 12px var(--neumorphic-light);
+}
+
+.neumorphic-btn {
+    background: var(--neumorphic-bg);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 4px 4px 8px var(--neumorphic-dark), 
+                -4px -4px 8px var(--neumorphic-light);
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    font-family: 'Tajawal', sans-serif;
+}
+
+.neumorphic-btn:hover {
+    box-shadow: 2px 2px 4px var(--neumorphic-dark), 
+                -2px -2px 4px var(--neumorphic-light);
+    transform: translateY(2px);
+}
+
+.neumorphic-btn:active {
+    box-shadow: inset 4px 4px 8px var(--neumorphic-dark), 
+                inset -4px -4px 8px var(--neumorphic-light);
+}
+
+/* تنسيقات خاصة للوحة التحكم */
+.sidebar {
+    height: 100vh;
+    position: fixed;
+    background: var(--neumorphic-bg);
+    box-shadow: 8px 8px 16px var(--neumorphic-dark);
+    border-radius: 0 20px 20px 0;
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+.main-content {
+    margin-right: 250px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.nav-link {
+    color: #6c757d;
+    border-radius: 12px;
+    margin: 5px 10px;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+    font-family: 'Tajawal', sans-serif;
+}
+
+.nav-link:hover, .nav-link.active {
+    background: var(--neumorphic-bg);
+    box-shadow: 4px 4px 8px var(--neumorphic-dark), 
+                -4px -4px 8px var(--neumorphic-light);
+    color: var(--primary-color);
+}
+
+.stat-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.stat-label {
+    color: #6c757d;
+}
+
+/* تنسيقات خاصة للجداول */
+.neumorphic-table {
+    background: var(--neumorphic-bg);
+    border-radius: 15px;
+    box-shadow: 8px 8px 16px var(--neumorphic-dark), 
+                -8px -8px 16px var(--neumorphic-light);
+    overflow: hidden;
+}
+
+.table th {
+    border-top: none;
+    background: var(--neumorphic-light);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* تنسيقات خاصة للنماذج */
+.form-section {
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* تنسيقات خاصة للرسوم البيانية */
+.chart-container {
+    background: var(--neumorphic-bg);
+    border-radius: 15px;
+    box-shadow: 4px 4px 8px var(--neumorphic-dark), 
+                -4px -4px 8px var(--neumorphic-light);
+    padding: 20px;
+    margin-bottom: 20px;
+    height: 400px;
+}
+
+/* تنسيقات خاصة للأزرار الملونة */
+.btn-primary {
+    background: var(--primary-color);
+    border: none;
+    box-shadow: 4px 4px 8px rgba(78, 115, 223, 0.3);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #2e59d9;
+    color: white;
+}
+
+.btn-success {
+    background: var(--success-color);
+    border: none;
+    box-shadow: 4px 4px 8px rgba(28, 200, 138, 0.3);
+    color: white;
+}
+
+.btn-success:hover {
+    background: #13b376;
+    color: white;
+}
+
+.btn-danger {
+    background: var(--danger-color);
+    border: none;
+    box-shadow: 4px 4px 8px rgba(231, 74, 59, 0.3);
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #d52a1a;
+    color: white;
+}
+
+.btn-warning {
+    background: var(--warning-color);
+    border: none;
+    box-shadow: 4px 4px 8px rgba(246, 194, 62, 0.3);
+    color: white;
+}
+
+.btn-warning:hover {
+    background: #f4b307;
+    color: white;
+}
+
+.btn-info {
+    background: var(--info-color);
+    border: none;
+    box-shadow: 4px 4px 8px rgba(54, 185, 204, 0.3);
+    color: white;
+}
+
+.btn-info:hover {
+    background: #2a97a3;
+    color: white;
+}
+
+/* تنسيقات خاصة للأيقونات */
+.icon-lg {
+    font-size: 2rem;
+}
+
+/* تنسيقات خاصة للطباعة */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        background: white;
+    }
+    
+    .neumorphic-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .main-content {
+        margin-right: 0;
+    }
+}
+
+/* تنسيقات خاصة للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        height: auto;
+        border-radius: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .main-content {
+        margin-right: 0;
+    }
+    
+    .chart-container {
+        height: 300px;
+    }
+}
+
+/* تنسيقات خاصة للنموذج المشروط */
+.modal-content.neumorphic-card {
+    border-radius: 20px;
+}
+
+.modal-header {
+    border-bottom: none;
+}
+
+.modal-footer {
+    border-top: none;
+}
+
+/* تنسيقات خاصة للصور المصغرة */
+.img-thumbnail {
+    border-radius: 12px;
+    box-shadow: 4px 4px 8px var(--neumorphic-dark), 
+                -4px -4px 8px var(--neumorphic-light);
+}
+
+/* تنسيقات خاصة للروابط الاجتماعية */
+.social-links a:hover {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+
+/* تنسيقات خاصة للتحميل */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* تنسيقات خاصة للإشعارات */
+.alert.neumorphic-alert {
+    background: var(--neumorphic-bg);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 4px 4px 8px var(--neumorphic-dark), 
+                -4px -4px 8px var(--neumorphic-light);
+}
+
+/* تنسيقات خاصة للشريط العلوي */
+.navbar.neumorphic-navbar {
+    background: var(--neumorphic-bg);
+    box-shadow: 0 4px 8px var(--neumorphic-dark);
+    border-radius: 0 0 20px 20px;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامج المحاسبة الشامل</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid">
+        <div id="auth-section" class="row justify-content-center align-items-center min-vh-100">
+            <div class="col-md-6 col-lg-4">
+                <div class="card neumorphic-card">
+                    <div class="card-body">
+                        <h3 class="text-center mb-4">تسجيل الدخول</h3>
+                        <form id="login-form">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">اسم المستخدم</label>
+                                <input type="text" class="form-control neumorphic-input" id="username" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">كلمة المرور</label>
+                                <input type="password" class="form-control neumorphic-input" id="password" required>
+                            </div>
+                            <button type="submit" class="btn neumorphic-btn w-100">دخول</button>
+                        </form>
+                        <div class="text-center mt-3">
+                            <a href="#" id="show-register">إنشاء حساب جديد</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card neumorphic-card mt-3" id="register-card" style="display: none;">
+                    <div class="card-body">
+                        <h3 class="text-center mb-4">إنشاء حساب جديد</h3>
+                        <form id="register-form">
+                            <div class="mb-3">
+                                <label for="new-username" class="form-label">اسم المستخدم</label>
+                                <input type="text" class="form-control neumorphic-input" id="new-username" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="new-password" class="form-label">كلمة المرور</label>
+                                <input type="password" class="form-control neumorphic-input" id="new-password" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="confirm-password" class="form-label">تأكيد كلمة المرور</label>
+                                <input type="password" class="form-control neumorphic-input" id="confirm-password" required>
+                            </div>
+                            <button type="submit" class="btn neumorphic-btn w-100">إنشاء حساب</button>
+                        </form>
+                        <div class="text-center mt-3">
+                            <a href="#" id="show-login">لدي حساب بالفعل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="dashboard" class="row" style="display: none;">
+            <!-- لوحة التحكم ستُضاف هنا -->
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/sample-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
